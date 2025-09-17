@@ -1,0 +1,21 @@
+# Core web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Database
+supabase
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+
+# Development tools (install separately if needed)
+# pytest
+# black 
+# flake8
+# mypy

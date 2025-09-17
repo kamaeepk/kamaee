@@ -1,0 +1,16 @@
+# Railway configuration for FastAPI backend
+[build]
+builder = "nixpacks"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 300
+restartPolicyType = "on_failure"
+
+[env]
+PORT = "8000"
+PYTHONUNBUFFERED = "1"
+PYTHONPATH = "/app"
+
+[networking]
+serviceName = "kamaee-backend"
